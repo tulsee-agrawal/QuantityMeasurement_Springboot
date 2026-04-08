@@ -1,0 +1,81 @@
+################################
+# OS / System Files
+################################
+.DS_Store
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+
+################################
+# Logs
+################################
+*.log
+logs/
+log/
+
+################################
+# Build Output (Maven / Gradle)
+################################
+target/
+build/
+out/
+
+################################
+# Dependency Caches
+################################
+.mvn/wrapper/maven-wrapper.jar
+.gradle/
+!gradle-wrapper.jar
+
+################################
+# IDE - IntelliJ IDEA
+################################
+.idea/
+*.iml
+
+################################
+# IDE - Eclipse / STS
+################################
+.project
+.classpath
+.settings/
+.springBeans
+.factorypath
+
+################################
+# IDE - VS Code
+################################
+.vscode/
+
+################################
+# Spring Boot
+################################
+spring.log
+application-local.yml
+application-dev.yml
+application-prod.yml
+
+################################
+# Environment Variables
+################################
+.env
+.env.*
+!.env.example
+
+################################
+# Test & Runtime
+################################
+hs_err_pid*
+replay_pid*
+*.hprof
+
+################################
+# Packaging
+################################
+*.war
+*.ear
+
+################################
+# Lombok
+################################
+lombok.config
